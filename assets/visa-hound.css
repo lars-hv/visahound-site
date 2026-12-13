@@ -92,10 +92,17 @@ input::placeholder { color: #54657b; opacity: 1; }
 .domain-box .watch-controls { display: flex; flex-wrap: wrap; align-items: stretch; gap: .45rem; margin-top: .35rem; }
 .domain-box .watch-controls input { flex: 1 1 11rem; }
 .domain-box .watch-controls button { flex: 1 0 auto; }
-.consent { display: flex; align-items: baseline; gap: .55em; margin-top: .6rem; }
-.consent input { width: 18px; height: 18px; min-height: 0; flex: none; margin: 0; accent-color: var(--color-ink); align-self: center; }
-#signup .consent label { padding: .6em 0; font: 550 1rem/1.5 var(--font-body); cursor: pointer; }
-#signup-hint { color: #485d76; }
+#signup .news {
+  display: flex;
+  align-items: center;
+  gap: .55em;
+  margin-top: .6rem;
+  padding: .6em 0;
+  font: 550 1rem/1.5 var(--font-body);
+  cursor: pointer;
+}
+#news { width: 18px; height: 18px; min-height: 0; flex: none; margin: 0; accent-color: var(--color-ink); }
+#signup-terms, #signup-hint { color: #485d76; text-align: center; }
 #signup-status:empty, #copy-status:empty { display: none; }
 #signup-status:not(:empty) { margin: .45rem 0; font-weight: 750; }
 #setup { --stack-space: .65rem; font-size: 1rem; }
@@ -186,7 +193,6 @@ figcaption { max-width: 33ch; margin: .95rem auto 0; font-size: 1rem; }
 #signup-form > button { width: 100%; }
 .disclosure:not([open]) > p { display: none; }
 [data-section="check"] { padding-block: var(--space-5); }
-#signup-hint { text-align: center; }
 @media (max-width: 25rem) {
   [data-section="hero"] .wrap { padding-inline: clamp(2px, 30px - 1em, .85rem); }
   #signup { padding-inline: clamp(3px, 30px - 1em, .9rem); }

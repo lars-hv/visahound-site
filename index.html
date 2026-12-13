@@ -33,11 +33,12 @@
               <div class="watch-controls">
                 <input id="email" type="email" required autocomplete="email" autocapitalize="none" spellcheck="false" placeholder="you@company.com" aria-describedby="signup-status">
               </div>
-              <div class="consent">
-                <input id="consent" type="checkbox" required aria-describedby="signup-status">
-                <label for="consent">I agree to the <a href="/terms/">Terms</a> and <a href="/privacy/">Privacy</a>.</label>
-              </div>
-              <button class="action" id="get-link" type="submit">Get my link</button>
+              <label class="news" for="news">
+                <input id="news" type="checkbox" autocomplete="off">
+                Email me when US visa rules change for founders. Unsubscribe anytime.
+              </label>
+              <button class="action" id="get-link" type="submit" aria-describedby="signup-terms">Get my link</button>
+              <p class="small" id="signup-terms">By continuing, you agree to the <a href="/terms/">Terms</a> and <a href="/privacy/">Privacy Policy</a>.</p>
               <p class="small" id="signup-hint">Free. Your link appears right here.</p>
             </form>
             <p class="small" id="signup-status" role="status"></p>
