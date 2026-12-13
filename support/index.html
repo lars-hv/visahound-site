@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en" data-skin="liberty">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#ffffff">
+  <title>Support · Visa Hound</title>
+  <link rel="icon" type="image/svg+xml" href="/assets/icon.svg">
+  <link rel="stylesheet" href="/assets/structure.css">
+  <link rel="stylesheet" href="/assets/visa-hound.css">
+</head>
+<body class="kit-layout">
+  <main class="band band-paper">
+    <div class="wrap legal stack">
+      <a class="brand" href="/"><img src="/assets/mark.svg" width="40" height="32" alt="">Visa Hound</a>
+      <h1>Support</h1>
+      <section class="stack"><h2>Setup guide</h2>
+        <p><a href="/#signup">Get my link</a> on the home page. Copy your personal link.</p>
+        <h3>Claude</h3><p>In Claude, open Customize, then Connectors, and add a custom connector. Name it Visa Hound and paste the connector URL.</p>
+        <h3>ChatGPT</h3><p>In ChatGPT on the web, open Plugins and add a custom MCP server. Paste the connector URL and select no authentication. Your workspace must allow custom servers.</p>
+        <h3>Claude Code</h3><p>Replace the example URL with your link and run this command.</p>
+        <code>claude mcp add --transport http visahound "https://example.com/your-link"</code>
+        <h3>Codex</h3>
+        <code>Add this to your Codex config.toml:
+[mcp_servers.visahound]
+url = "https://example.com/your-link"</code>
+      </section>
+      <section class="stack"><h2>Try asking</h2>
+        <ul><li>Which US visa lets my spouse work from day one?</li><li>What should our family bring to the embassy?</li><li>What happens to our visa when our next round closes?</li></ul>
+      </section>
+      <section class="stack"><h2>Get your link back</h2>
+        <p>Type the same email in the <a href="/#signup">signup box</a>. Your link appears right there.</p>
+        <p>For help, email <a href="mailto:privacy@domainhound.dev">privacy@<wbr>domainhound.dev</a>.</p>
+      </section>
+      <p class="small">Visa Hound is run by BrightBoard AS, org. no. 935 969 034, Middelthuns gate 13C, 0368 Oslo, Norway.</p>
+    </div>
+  </main>
+  <footer class="site-foot"><div class="wrap foot">
+    <nav class="cluster" aria-label="Footer"><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a><a href="/support/">Support</a></nav>
+    <span class="small">Visa Hound is made by BrightBoard AS.</span>
+  </div></footer>
+</body>
+</html>

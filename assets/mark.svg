@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 128">
+  <title>Visa Hound</title>
+  <!-- A raised muzzle, a pendulous ear and a squared-off passport. -->
+  <path fill="#132b4b" d="M6 119c13-13 25-29 29-49l-8 6 9-18-9 5c6-14 14-29 27-40C69 9 84 8 97 14l11 6 7 10 18 4 19-1 4 5-4 12-16 6-10-1-8 7-15-1-9-4-10 6-13 24-7 21 7 6-23 6 3-7-17 6 4-8-24 9z"/>
+  <path fill="#fff" d="M96 27l12 5-6 3-6-2 5-1zM127 38l19-1-5 2-13 1zM100 49q12 6 27-2l14-2-12 5q-17 9-29-1z"/>
+  <path fill="#fff" d="M74 22c-8 3-12 12-13 23-1 14-2 21-10 30 9 2 18-3 25-13 8-12 9-25 5-35 2 14-1 24-8 34-5 7-11 11-17 12 6-9 7-16 8-28s4-19 10-23z"/>
+  <g stroke="#fff" stroke-linecap="round" fill="none">
+    <path stroke-width="1.5" d="M90 18q6 1 12 6M85 20q6 0 10 3M59 27q-10 9-14 24M55 36q-7 9-9 18M50 46l-6 13M74 37q2 15-8 28M70 43q0 10-5 17M88 47q-1 7-5 12M31 101l-9 12M39 99l-10 13M46 99l-9 12M53 99l-8 10M60 98l-7 9"/>
+    <path stroke-width="4" d="M31 80q16 11 41 12"/>
+    <path stroke-width="1.5" d="M33 76q16 11 41 12"/>
+  </g>
+  <path fill="#b31942" stroke="#fff" stroke-width="1.1" d="m68 89 2.3 5.7 6.3.3-5 4 1.6 6.1-5.2-3.5-5.2 3.5 1.6-6.1-5-4 6.3-.3z"/>
+  <g transform="rotate(-12 130 54)">
+    <path d="M118 54h26v34h-26z" fill="#132b4b" stroke="#fff" stroke-width="1.7"/>
+    <g fill="none" stroke="#fff" stroke-width="1.2">
+      <path d="M121 56v29m5-5h12"/>
+      <circle cx="132" cy="68" r="5.8"/><ellipse cx="132" cy="68" rx="2.6" ry="5.8"/><path d="M126.5 68h11"/>
+    </g>
+  </g>
+</svg>

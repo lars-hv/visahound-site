@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en" data-skin="liberty">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="referrer" content="no-referrer">
+  <title>Visa Hound · The right US visa for your whole family.</title>
+  <meta name="description" content="Add Visa Hound to Claude or ChatGPT. Right visa, real timeline, the fine print.">
+  <link rel="canonical" href="https://visahound.dev/">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/structure.css">
+  <link rel="stylesheet" href="assets/focal.css">
+  <link rel="stylesheet" href="assets/domain-box.css">
+  <link rel="stylesheet" href="assets/visa-hound.css">
+  <script type="module" src="assets/signup.js"></script>
+  <script type="module" src="assets/check.js"></script>
+</head>
+<body class="kit-layout">
+  <main id="main">
+    <section class="band-paper" data-section="hero" aria-labelledby="hero-title">
+      <div class="wrap">
+        <header>
+          <div class="mast-rule"><span class="brand"><img src="assets/mark.svg" width="40" height="32" alt="">Visa Hound</span></div>
+          <p class="kicker">Founders moving to the US</p>
+          <h1 id="hero-title">THE RIGHT US VISA FOR YOUR WHOLE FAMILY.</h1>
+          <p class="subline">Add Visa Hound to Claude or ChatGPT. Right visa, real timeline, the fine print.</p>
+        </header>
+        <div class="kit-hero">
+          <div class="form-card domain-box" id="signup" data-focal="signup">
+            <form id="signup-form" method="post" novalidate>
+              <label for="email">Email</label>
+              <div class="watch-controls">
+                <input id="email" type="email" required autocomplete="email" autocapitalize="none" spellcheck="false" placeholder="you@company.com" aria-describedby="signup-status">
+              </div>
+              <div class="consent">
+                <input id="consent" type="checkbox" required aria-describedby="signup-status">
+                <label for="consent">I agree to the <a href="/terms/">Terms</a> and <a href="/privacy/">Privacy</a>.</label>
+              </div>
+              <button class="action" id="get-link" type="submit">Get my link</button>
+              <p class="small" id="signup-hint">Free. Your link appears right here.</p>
+            </form>
+            <p class="small" id="signup-status" role="status"></p>
+            <div id="setup" class="stack" hidden>
+              <label for="personal-link">Your link. Keep it private.</label>
+              <div class="watch-controls">
+                <input id="personal-link" type="text" readonly spellcheck="false">
+                <button type="button" class="action" id="copy">Copy</button>
+              </div>
+              <p class="small" id="copy-status" role="status"></p>
+              <p id="setup-claude"></p>
+              <p id="setup-chatgpt"></p>
+              <code id="setup-claudeCode"></code>
+              <code id="setup-codex"></code>
+              <p>More help: <a href="/support/">Setup guide</a></p>
+            </div>
+          </div>
+          <div class="engraving" aria-hidden="true"><img src="assets/mark.svg" alt="" width="160" height="128" fetchpriority="high"></div>
+        </div>
+      </div>
+    </section>
+    <section class="band band-tint" data-section="check" aria-labelledby="check-title">
+      <div class="wrap">
+        <h2 id="check-title"><span>Try</span> it. Ten seconds.</h2>
+        <form id="check-form">
+          <label>Your nationality<span class="country-field"><select id="nationality" required></select><span aria-hidden="true" id="nationality-text"></span></span></label>
+          <label>Co-founder's nationality<span class="country-field"><select id="cofounder"><option value="">No co-founder</option></select><span aria-hidden="true" id="cofounder-text"></span></span></label>
+          <label>Spouse coming?<select id="spouse"><option value="yes">Yes</option><option value="no">No</option></select></label>
+          <label>Children<input type="number" id="child-count" min="0" max="99" value="0" step="1" required></label>
+          <label>Move year<select id="move-year" required></select></label>
+          <button class="action" type="submit" id="check-visa">Check my visa</button>
+        </form>
+        <div class="domain-answer" id="check-answer" hidden>
+          <p id="check-status" role="status" tabindex="-1"></p>
+          <div id="full-plan" hidden><p id="plan-prompt">The full plan lives in your AI.</p><a class="action" href="#signup">Get my link</a></div>
+        </div>
+      </div>
+    </section>
+    <section class="band band-paper" data-section="steps" aria-labelledby="steps-title">
+      <div class="wrap">
+        <h2 id="steps-title">It lives in your AI.</h2>
+        <ol class="step-list numbered" role="list">
+          <li><h3>Get your link.</h3><p>Email in, link out.</p></li>
+          <li><h3>Add it.</h3><p>Claude, ChatGPT, Claude Code or Codex. One paste.</p></li>
+          <li><h3>Ask about your family.</h3><p>It picks the path, with the embassy steps.</p></li>
+          <li><h3>Ask before every round.</h3><p>It checks your cap table against the visa.</p></li>
+        </ol>
+      </div>
+    </section>
+    <section class="band band-brand" id="proof" data-section="proof" aria-labelledby="proof-title">
+      <div class="wrap split">
+        <header>
+          <div class="stars" aria-hidden="true"></div>
+          <p class="stamp">TESTED ON 40 NEW CASES · <time datetime="2026-12-13">13 DEC 2026</time></p>
+          <h2 id="proof-title">Right visa 38 of 40 times. ChatGPT alone: 34.</h2>
+          <p class="small">40 new founder cases from US government rules. The same OpenAI model, with and without Visa Hound. Graded blind.</p>
+        </header>
+        <figure>
+          <div class="phone" data-focal="phone">
+            <div class="screen">
+              <div class="status-bar" aria-hidden="true"><span>9:41</span><i class="island"></i><svg viewBox="0 0 45 12" fill="currentColor"><path d="M0 8h2v3H0zm4-2h2v5H4zm4-3h2v8H8zm4-2h2v10h-2z"/><rect x="23" y="2" width="19" height="8" rx="2" fill="none" stroke="currentColor"/><path d="M25 4h14v4H25zm18 0h2v4h-2z"/></svg></div>
+              <div class="contact"><img src="assets/mark.svg" width="35" height="28" loading="lazy" alt="">Visa Hound</div>
+              <div class="phone-content thread" role="region" aria-label="Visa Hound chat" tabindex="0">
+                <div class="message outgoing"><p class="bubble">I'm French and own 100% of my startup. Moving to Austin in 2027. My husband has to work.</p></div>
+                <div class="message incoming"><p class="bubble">One question first. Is your own money already committed and at risk in the business?</p></div>
+                <div class="message outgoing"><p class="bubble">Yes.</p></div>
+                <div class="message incoming"><p class="bubble">Then E-2. Your husband can work from arrival. About 2 to 4 months. Works while French owners keep at least half the company.</p></div>
+              </div>
+              <div class="home-bar"></div>
+            </div>
+          </div>
+          <figcaption>A sample founder. Visa Hound's real answer, 13 Dec 2026.</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="band band-paper" data-section="faq" aria-label="FAQ">
+      <div class="wrap faq-list">
+        <details class="disclosure"><summary>Do I still need a lawyer?</summary><p>Only to file. Visa Hound does the homework first.</p></details>
+        <details class="disclosure"><summary>How current are the rules?</summary><p>Each rule is checked against its government page every day.</p></details>
+      </div>
+    </section>
+    <div class="band-tint" data-section="trust"><div class="wrap"><p class="trust">Every answer in your AI cites the official rule.</p></div></div>
+    <section class="band band-brand" data-section="cta" aria-labelledby="close-title">
+      <div class="wrap split">
+        <div class="stack"><div class="stars" aria-hidden="true"></div><h2 id="close-title">Bring the whole pack.</h2><a class="action" href="#signup">Get my link</a><p>Spouse and kids are in every answer.</p></div>
+        <div class="engraving" aria-hidden="true"><img src="assets/mark.svg" width="160" height="128" alt="" loading="lazy"></div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-foot"><div class="wrap foot">
+    <nav class="cluster" aria-label="Footer"><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a><a href="/support/">Support</a></nav>
+    <span class="small">Visa Hound is made by BrightBoard AS.</span>
+  </div></footer>
+</body>
+</html>
