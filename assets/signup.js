@@ -4,7 +4,7 @@ export function bindSignup(page, send = fetch) {
   const get = id => page.getElementById(id);
   const form = get('signup-form');
   const email = get('email');
-  const consent = get('consent');
+  const news = get('news');
   const button = get('get-link');
   const status = get('signup-status');
   const link = get('personal-link');
@@ -14,7 +14,6 @@ export function bindSignup(page, send = fetch) {
   function reset() {
     status.textContent = '';
     email.removeAttribute('aria-invalid');
-    consent.removeAttribute('aria-invalid');
     get('signup-hint').hidden = false;
     button.textContent = 'Get my link';
   }
@@ -25,16 +24,15 @@ export function bindSignup(page, send = fetch) {
     if (button.disabled || form.hidden) return;
     reset();
     get('signup-hint').hidden = true;
-    if (!email.validity.valid || !consent.checked) {
-      const invalid = email.validity.valid ? consent : email;
-      status.textContent = invalid === email ? 'Enter an address like you@company.com.' : 'Tick the box to get your link.';
-      invalid.setAttribute('aria-invalid', 'true');
-      invalid.focus();
+    if (!email.validity.valid) {
+      status.textContent = 'Enter an address like you@company.com.';
+      email.setAttribute('aria-invalid', 'true');
+      email.focus();
       return;
     }
 
     button.disabled = true;
-    consent.disabled = true;
+    news.disabled = true;
     email.readOnly = true;
     button.textContent = 'Getting your link…';
     const controller = new AbortController();
@@ -43,7 +41,7 @@ export function bindSignup(page, send = fetch) {
       const response = await send(SIGNUP_URL, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ email: email.value.trim(), consent: true, source: 'visahound.dev' }),
+        body: JSON.stringify({ email: email.value.trim(), news: news.checked }),
         signal: controller.signal,
         cache: 'no-store',
         referrerPolicy: 'no-referrer',
@@ -69,7 +67,7 @@ export function bindSignup(page, send = fetch) {
     } finally {
       clearTimeout(timer);
       email.readOnly = false;
-      consent.disabled = false;
+      news.disabled = false;
       button.disabled = false;
     }
   });
