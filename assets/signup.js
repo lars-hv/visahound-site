@@ -59,7 +59,7 @@ export function bindSignup(page, send = fetch) {
       }
       link.value = result.link;
       for (const client of clients) get('setup-' + client).textContent = result.setup[client];
-      status.textContent = result.returning ? 'Welcome back. Same link.' : '';
+      status.textContent = result.returning ? 'Welcome back. Here is a new link. Old links still work.' : '';
       form.hidden = true;
       setup.hidden = false;
       link.focus();
